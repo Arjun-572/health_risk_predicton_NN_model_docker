@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  web:
+    build: .
+    image: health-risk-app:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./:/app   # mounts project directory into container
+    environment:
+      - PYTHONUNBUFFERED=1
